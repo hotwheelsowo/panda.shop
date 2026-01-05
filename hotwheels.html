@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>panda.shop – Hot Wheels</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: url('https://images.unsplash.com/photo-1604079628040-94301bb21b91') repeat;
+      background-size: cover;
+      color: #fff;
+      text-align: center;
+    }
+
+    header {
+      padding: 20px 0;
+    }
+
+    header h1 {
+      font-size: 2em;
+      color: #ff4500;
+      margin: 0;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background: rgba(0,0,0,0.75);
+      border-radius: 15px;
+      padding: 15px;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      margin: 10px 0 0 0;
+      color: #00ccff;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #ff4500;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .navigation {
+      margin: 20px 0;
+    }
+
+    .navigation a {
+      margin: 0 15px;
+      color: #ff4500;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #000;
+      font-size: 0.9em;
+      color: #aaa;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Hot Wheels – aktualne oferty</h1>
+</header>
+
+<!-- Nawigacja -->
+<div class="navigation">
+  <a href="index.html">🏠 Strona główna</a>
+  <a href="pokemon.html">🃏 Karty Pokémon</a>
+  <a href="contact.html">✉️ Kontakt</a>
+</div>
+
+<!-- Produkty -->
+<div class="products">
+
+  <div class="card">
+    <!-- TUTAJ wklej link do zdjęcia samochodzika -->
+    <img src=https://images1.vinted.net/t/06_0077c_nKXGnWAeMxC61CywwykPjSaj/f800/1767595086.webp?s=7e9a7253f6ff28e03e8c7281bb445010d9294247 alt="TH Case A">
+    <h3>TH Case A</h3>
+    <a class="btn" href="https://www.vinted.pl/items/7877463749-th-case-a" target="_blank">
+      Kup na Vinted
+    </a>
+  </div>
+
+  <div class="card">
+    <!-- TUTAJ wklej drugi link do zdjęcia -->
+    <img src=https://images1.vinted.net/t/05_0112d_h1KBqGKWq5tr4qgPoWRqon1e/f800/1767595047.webp?s=d0b18093be8de15617186988b92b2f0f7d97584d alt="TH Case A 2026">
+    <h3>TH Case A 2026</h3>
+    <a class="btn" href="https://www.vinted.pl/items/7877463184-th-case-a-2026" target="_blank">
+      Kup na Vinted
+    </a>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 panda.shop | Sprzedaż przez Vinted
+</footer>
+
+</body>
+</html>
